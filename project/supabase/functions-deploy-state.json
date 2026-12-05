@@ -1,0 +1,17 @@
+{
+  "projectId": "73421514",
+  "functions": {
+    "export-ical": {
+      "hasChanged": false,
+      "hash": "c8faf50e808570333f08cae64caf14673a72ddff349cc0c3767d64aa975fef63"
+    },
+    "sync-ical": {
+      "hasChanged": false,
+      "hash": "dbb42ef20577144745c88259f3b535aaa2c61ac2f5a05efd553133dd48e566e0"
+    },
+    "bulk-import": {
+      "hasChanged": false,
+      "hash": "a4720d25d60ae9fbf4f98e05438fc9aaec9635401a9e95c9d1688a7cc08309e5"
+    }
+  }
+}
